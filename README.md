@@ -35,7 +35,7 @@ Every organisation has a few specialists that many teams lean on, and their over
 | **What to Move First** | The tasks to reassign or back up first. |
 | **Guided Questions** | Who is overloaded and for how long, what stops if someone is away, whether new requests can be taken on, where a hire or backup helps most and whether overtime is structural. |
 
-**Screens in the demo:** Overview · Load by Person · Who Takes the Hours · Continuity · Requests · By Month · What to Move First · Definitions and Method
+**Screens in the Demo:** Overview · Load by Person · Who Takes the Hours · Continuity · Requests · By Month · What to Move First · Definitions and Method
 
 ## How It Works
 
@@ -99,4 +99,4 @@ There is no install or build step. All data is embedded in `index.html` and the 
 | [invoice-variance-commentary](https://github.com/athar-karim/invoice-variance-commentary) | Invoice Variance Commentary | [Open](https://athar-karim.github.io/invoice-variance-commentary/) |
 | [athar-karim.github.io](https://github.com/athar-karim/athar-karim.github.io) | Source for the Portfolio Site and All Live Browser Demos | [Open](https://athar-karim.github.io/) |
 
-**Full portfolio:** [athar-karim.github.io](https://athar-karim.github.io/) (26 systems) · [CV (PDF)](https://athar-karim.github.io/Athar-Karim-CV.pdf) · [LinkedIn](https://www.linkedin.com/in/athar-karim/) · [GitHub Profile](https://github.com/athar-karim)
+**Full Portfolio:** [athar-karim.github.io](https://athar-karim.github.io/) (26 systems) · [CV (PDF)](https://athar-karim.github.io/Athar-Karim-CV.pdf) · [LinkedIn](https://www.linkedin.com/in/athar-karim/) · [GitHub Profile](https://github.com/athar-karim)
