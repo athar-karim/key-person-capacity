@@ -37,6 +37,16 @@ Every organisation has a few specialists that many teams lean on, and their over
 
 **Screens in the Demo:** Overview · Load by Person · Who Takes the Hours · Continuity · Requests · By Month · What to Move First · Definitions and Method
 
+## KPIs Covered
+
+| KPI | What It Measures |
+| --- | --- |
+| **Load Ratio by Key Person** | Workload against capacity for each key person, weekly and month by month. |
+| **Overtime Hours** | Overtime worked by each key person, by week and by month. |
+| **Slipped Hours** | Hours of work that slipped, by person and by month. |
+| **Weighted Hours a Week** | Hours a week weighted by criticality, grouped by dependent team, department and type of work. |
+| **Critical Tasks by Cover** | Critical tasks classed as covered, partly covered or single point, with leave in the next 90 days and what it leaves uncovered. |
+
 ## How It Works
 
 ```text

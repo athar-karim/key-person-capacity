@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this system or method, please cite it as below."
+type: software
+title: "Key-Person Capacity Check"
+authors:
+  - family-names: "Karim"
+    given-names: "Athar"
+repository-code: "https://github.com/athar-karim/key-person-capacity"
+url: "https://athar-karim.github.io/key-person-capacity/"
+license: "MIT"
+version: "1.0.0"
+date-released: "2026-12-18"
